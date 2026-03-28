@@ -1,0 +1,164 @@
+/* ---------- BACKGROUND ---------- */
+
+.stApp {
+background: #f5f7fb;
+font-family: 'Segoe UI', sans-serif;
+}
+
+/* ---------- HEADER ---------- */
+
+.main-title {
+font-size:36px;
+font-weight:700;
+color:#111827;
+margin-bottom:20px;
+}
+
+/* ---------- CAMERA IMAGE ---------- */
+
+img {
+border-radius:15px;
+}
+
+
+/* ---------- BUTTON ---------- */
+
+div.stButton > button {
+background:#2f5fd3;
+color:white;
+border-radius:12px;
+height:45px;
+width:200px;
+font-size:16px;
+border:none;
+transition:none; /* disables hover animation */
+}
+
+/* ---------- BUTTON HOVER (NO COLOR CHANGE) ---------- */
+
+div.stButton > button:hover {
+background:#2f5fd3 !important;
+color:white !important;
+opacity:1 !important;
+transform:none !important;
+box-shadow:none !important;
+}
+
+/* ---------- BUTTON CONTAINER ---------- */
+
+.button-container{
+display:flex;
+justify-content:center;   /* center horizontally */
+align-items:center;
+gap:60px;                 /* space between buttons */
+margin-top:30px;
+margin-bottom:30px;
+}
+/* ---------- CENTER BUTTON ROW ---------- */
+
+.button-center {
+display: flex;
+justify-content: center;
+gap: 50px;   /* space between buttons */
+margin-top: 25px;
+margin-bottom: 35px;
+}
+
+/* ---------- EMOTION CARD ---------- */
+
+.card {
+background:#f3f4f6;
+padding:40px;
+border-radius:20px;
+text-align:center;
+width:100%;
+min-height:520px;
+
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+
+box-shadow:0px 10px 25px rgba(0,0,0,0.15);
+}
+
+
+/* ---------- EMOTION ANALYSIS TITLE ---------- */
+
+.analysis-title{
+font-size:48px !important;
+font-weight:700 !important;
+color:#2563eb !important;
+margin-bottom:35px !important;
+text-align:center;
+}
+/* ---------- EMOTION TEXT ---------- */
+
+.emotion-text{
+font-size:55px;  
+
+font-weight:700;
+color:#2563eb;
+margin-bottom:25px;
+}
+
+/* ---------- CONFIDENCE ---------- */
+
+.confidence-text{
+font-size:40px;
+font-weight:600;
+color:#374151;
+margin-bottom:20px;
+}
+
+/* ---------- TIME ---------- */
+
+.time-text{
+font-size:34px;
+color:#374151;
+margin-bottom:15px;
+}
+
+/* ---------- LATENCY ---------- */
+
+.latency-text{
+font-size:30px;
+color:#6b7280;
+}
+
+/* ---------- FILE UPLOADER CARD ---------- */
+
+[data-testid="stFileUploader"]{
+background:#f3f4f6;
+padding:25px;
+border-radius:20px;
+
+box-shadow:0px 10px 25px rgba(0,0,0,0.15);
+
+border:1px solid #e5e7eb;
+}
+
+/* uploader text */
+
+[data-testid="stFileUploader"] label{
+font-size:22px;
+font-weight:600;
+color:#111827;
+}
+
+/* browse button */
+
+[data-testid="stFileUploader"] button{
+background:#2f5fd3;
+color:white;
+border-radius:10px;
+border:none;
+padding:8px 16px;
+}
+
+/* hover fix */
+
+[data-testid="stFileUploader"] button:hover{
+background:#2f5fd3 !important;
+opacity:1 !important;
+}

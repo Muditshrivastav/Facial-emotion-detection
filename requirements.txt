@@ -1,0 +1,6 @@
+transformers
+opencv-python
+torch
+deepface
+numpy
+streamlit
